@@ -18,11 +18,11 @@
 
   --accent-primary: #19C4C8;
   --accent-secondary: #5DE0DD;
-  --accent-glow: rgba(25, 196, 200, 0.22);
-  --accent-dim: rgba(25, 196, 200, 0.08);
-  --accent-border: rgba(25, 196, 200, 0.25);
+  --accent-glow: rgba(var(--accent-rgb), 0.22);
+  --accent-dim: rgba(var(--accent-rgb), 0.08);
+  --accent-border: rgba(var(--accent-rgb), 0.25);
 
-  --border-subtle: rgba(25, 196, 200, 0.12);
+  --border-subtle: rgba(var(--accent-rgb), 0.12);
   --border-panel: rgba(230, 237, 243, 0.08);
   --border-light: rgba(230, 237, 243, 0.14);
 
@@ -37,7 +37,7 @@
   /* Elevations & Shadows */
   --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.4);
   --shadow-panel: 0 8px 32px rgba(0, 0, 0, 0.6);
-  --shadow-cyan-glow: 0 0 25px rgba(25, 196, 200, 0.15);
+  --shadow-cyan-glow: 0 0 25px rgba(var(--accent-rgb), 0.15);
 
   /* Layout */
   --navbar-height: 72px;
@@ -70,11 +70,11 @@
 
   --accent-primary: #0891b2;
   --accent-secondary: #0284c7;
-  --accent-glow: rgba(8, 145, 178, 0.2);
-  --accent-dim: rgba(8, 145, 178, 0.08);
-  --accent-border: rgba(8, 145, 178, 0.28);
+  --accent-glow: rgba(var(--accent-rgb), 0.2);
+  --accent-dim: rgba(var(--accent-rgb), 0.08);
+  --accent-border: rgba(var(--accent-rgb), 0.28);
 
-  --border-subtle: rgba(8, 145, 178, 0.18);
+  --border-subtle: rgba(var(--accent-rgb), 0.18);
   --border-panel: rgba(15, 23, 42, 0.09);
   --border-light: rgba(15, 23, 42, 0.14);
 
@@ -84,7 +84,7 @@
 
   --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.05);
   --shadow-panel: 0 8px 30px rgba(15, 23, 42, 0.08);
-  --shadow-cyan-glow: 0 0 25px rgba(8, 145, 178, 0.14);
+  --shadow-cyan-glow: 0 0 25px rgba(var(--accent-rgb), 0.14);
 
   color-scheme: light;
 }
@@ -144,7 +144,7 @@ button, a {
   pointer-events: none;
   z-index: 0;
   background-image: 
-    radial-gradient(ellipse 80% 50% at 50% -20%, rgba(25, 196, 200, 0.07), transparent 70%),
+    radial-gradient(ellipse 80% 50% at 50% -20%, rgba(var(--accent-rgb), 0.07), transparent 70%),
     linear-gradient(to right, rgba(230, 237, 243, 0.018) 1px, transparent 1px),
     linear-gradient(to bottom, rgba(230, 237, 243, 0.018) 1px, transparent 1px);
   background-size: 100% 100%, 48px 48px, 48px 48px;
@@ -222,7 +222,7 @@ button {
 ::-webkit-scrollbar-thumb {
   background: #192733;
   border-radius: 3px;
-  border: 1px solid rgba(25, 196, 200, 0.15);
+  border: 1px solid rgba(var(--accent-rgb), 0.15);
 }
 
 ::-webkit-scrollbar-thumb:hover {
@@ -291,14 +291,14 @@ button {
    ========================================================================== */
 [data-theme="light"] .bg-grid-overlay {
   background-image: 
-    radial-gradient(ellipse 80% 50% at 50% -20%, rgba(8, 145, 178, 0.08), transparent 70%),
+    radial-gradient(ellipse 80% 50% at 50% -20%, rgba(var(--accent-rgb), 0.08), transparent 70%),
     linear-gradient(to right, rgba(15, 23, 42, 0.04) 1px, transparent 1px),
     linear-gradient(to bottom, rgba(15, 23, 42, 0.04) 1px, transparent 1px);
 }
 
 [data-theme="light"] .navbar-header.is-scrolled {
   background-color: rgba(255, 255, 255, 0.96);
-  border-bottom-color: rgba(8, 145, 178, 0.25);
+  border-bottom-color: rgba(var(--accent-rgb), 0.25);
   box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
 }
 
@@ -355,8 +355,8 @@ button {
    -------------------------------------------------------------------------- */
 [data-theme="light"] .card-primary {
   background: #ffffff !important;
-  border-color: rgba(8, 145, 178, 0.35) !important;
-  box-shadow: 0 10px 32px rgba(15, 23, 42, 0.08), 0 0 20px rgba(8, 145, 178, 0.08) !important;
+  border-color: rgba(var(--accent-rgb), 0.35) !important;
+  box-shadow: 0 10px 32px rgba(15, 23, 42, 0.08), 0 0 20px rgba(var(--accent-rgb), 0.08) !important;
 }
 
 [data-theme="light"] .experience-card-container {
@@ -378,7 +378,7 @@ button {
 
 [data-theme="light"] .xdr-soc-hud {
   background: #f1f5f9 !important;
-  border-color: rgba(8, 145, 178, 0.25) !important;
+  border-color: rgba(var(--accent-rgb), 0.25) !important;
 }
 
 [data-theme="light"] .soc-hud-label {
@@ -405,15 +405,15 @@ button {
 [data-theme="light"] .arch-node-box.node-active,
 [data-theme="light"] .net-node-box:hover,
 [data-theme="light"] .net-node-box.node-active {
-  background: rgba(8, 145, 178, 0.08) !important;
+  background: rgba(var(--accent-rgb), 0.08) !important;
   border-color: var(--accent-primary) !important;
-  box-shadow: 0 0 12px rgba(8, 145, 178, 0.2) !important;
+  box-shadow: 0 0 12px rgba(var(--accent-rgb), 0.2) !important;
 }
 
 [data-theme="light"] .arch-node-primary,
 [data-theme="light"] .net-node-accent {
   background: #f0fdfa !important;
-  border-color: rgba(8, 145, 178, 0.35) !important;
+  border-color: rgba(var(--accent-rgb), 0.35) !important;
 }
 
 [data-theme="light"] .arch-node-title,
@@ -447,8 +447,8 @@ button {
 
 [data-theme="light"] .arch-info-callout,
 [data-theme="light"] .net-info-callout {
-  background: rgba(8, 145, 178, 0.08) !important;
-  border-color: rgba(8, 145, 178, 0.3) !important;
+  background: rgba(var(--accent-rgb), 0.08) !important;
+  border-color: rgba(var(--accent-rgb), 0.3) !important;
 }
 
 [data-theme="light"] .info-title {
@@ -460,8 +460,8 @@ button {
 }
 
 [data-theme="light"] .recruiter-summary-banner {
-  background: rgba(8, 145, 178, 0.06) !important;
-  border-color: rgba(8, 145, 178, 0.28) !important;
+  background: rgba(var(--accent-rgb), 0.06) !important;
+  border-color: rgba(var(--accent-rgb), 0.28) !important;
   border-left-color: var(--accent-primary) !important;
 }
 
@@ -562,7 +562,7 @@ button {
 
 [data-theme="light"] .dossier-card {
   background-color: #ffffff !important;
-  border-color: rgba(8, 145, 178, 0.25) !important;
+  border-color: rgba(var(--accent-rgb), 0.25) !important;
   box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06) !important;
 }
 
@@ -571,7 +571,7 @@ button {
 }
 
 [data-theme="light"] .research-field {
-  background: rgba(8, 145, 178, 0.06) !important;
+  background: rgba(var(--accent-rgb), 0.06) !important;
 }
 
 [data-theme="light"] .field-value {
@@ -626,8 +626,8 @@ button {
    -------------------------------------------------------------------------- */
 [data-theme="light"] .featured-project-container {
   background-color: #ffffff !important;
-  border-color: rgba(8, 145, 178, 0.28) !important;
-  box-shadow: 0 8px 30px rgba(15, 23, 42, 0.06), 0 0 20px rgba(8, 145, 178, 0.06) !important;
+  border-color: rgba(var(--accent-rgb), 0.28) !important;
+  box-shadow: 0 8px 30px rgba(15, 23, 42, 0.06), 0 0 20px rgba(var(--accent-rgb), 0.06) !important;
 }
 
 [data-theme="light"] .standard-project-card {
@@ -675,7 +675,7 @@ button {
 }
 
 [data-theme="light"] .control-badge-btn.control-active {
-  background: rgba(8, 145, 178, 0.1) !important;
+  background: rgba(var(--accent-rgb), 0.1) !important;
   border-color: var(--accent-primary) !important;
 }
 
@@ -723,8 +723,8 @@ button {
    -------------------------------------------------------------------------- */
 [data-theme="light"] .research-primary-card {
   background: #ffffff !important;
-  border-color: rgba(8, 145, 178, 0.28) !important;
-  box-shadow: 0 8px 30px rgba(15, 23, 42, 0.06), 0 0 20px rgba(8, 145, 178, 0.06) !important;
+  border-color: rgba(var(--accent-rgb), 0.28) !important;
+  box-shadow: 0 8px 30px rgba(15, 23, 42, 0.06), 0 0 20px rgba(var(--accent-rgb), 0.06) !important;
 }
 
 [data-theme="light"] .research-domain-card {
@@ -756,7 +756,7 @@ button {
 
 [data-theme="light"] .skills-matrix-card:hover {
   border-color: var(--accent-primary) !important;
-  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08), 0 0 16px rgba(8, 145, 178, 0.12) !important;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08), 0 0 16px rgba(var(--accent-rgb), 0.12) !important;
 }
 
 [data-theme="light"] .matrix-card-title {
@@ -789,7 +789,7 @@ button {
 }
 
 [data-theme="light"] .contact-cta-button {
-  background: rgba(8, 145, 178, 0.08);
+  background: rgba(var(--accent-rgb), 0.08);
   border-color: var(--accent-primary);
   color: var(--accent-primary);
 }
@@ -797,7 +797,7 @@ button {
 [data-theme="light"] .contact-cta-button:hover {
   background: var(--accent-primary) !important;
   color: #ffffff !important;
-  box-shadow: 0 6px 24px rgba(8, 145, 178, 0.35) !important;
+  box-shadow: 0 6px 24px rgba(var(--accent-rgb), 0.35) !important;
 }
 
 [data-theme="light"] .contact-cta-button:hover .cta-button-arrow,
@@ -831,7 +831,7 @@ button {
 }
 
 [data-theme="light"] .portrait-card {
-  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.08), 0 0 0 1px rgba(8, 145, 178, 0.18) !important;
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.08), 0 0 0 1px rgba(var(--accent-rgb), 0.18) !important;
 }
 
 [data-theme="light"] .hero-btn-secondary {
@@ -842,10 +842,10 @@ button {
 }
 
 [data-theme="light"] .hero-btn-secondary:hover {
-  background-color: rgba(8, 145, 178, 0.08) !important;
+  background-color: rgba(var(--accent-rgb), 0.08) !important;
   border-color: var(--accent-primary) !important;
   color: var(--accent-primary) !important;
-  box-shadow: 0 4px 16px rgba(8, 145, 178, 0.18) !important;
+  box-shadow: 0 4px 16px rgba(var(--accent-rgb), 0.18) !important;
 }
 
 [data-theme="light"] ::-webkit-scrollbar-track {
@@ -854,7 +854,7 @@ button {
 
 [data-theme="light"] ::-webkit-scrollbar-thumb {
   background: #cbd5e1;
-  border: 1px solid rgba(8, 145, 178, 0.2);
+  border: 1px solid rgba(var(--accent-rgb), 0.2);
 }
 
 [data-theme="light"] ::-webkit-scrollbar-thumb:hover {

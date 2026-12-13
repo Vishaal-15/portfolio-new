@@ -6,17 +6,9 @@ import './Footer.css';
 export const Footer: React.FC = () => {
   const { contact } = PORTFOLIO_DATA;
 
-  const handleNavScroll = (e: React.MouseEvent, sectionId: string) => {
-    e.preventDefault();
-    const element = document.getElementById(sectionId);
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
-    }
-  };
-
   const handleScrollToTop = (e: React.MouseEvent) => {
     e.preventDefault();
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    window.scrollTo({ top: 0, behavior: 'auto' });
   };
 
   return (
@@ -46,7 +38,6 @@ export const Footer: React.FC = () => {
               <li>
                 <a
                   href="#about"
-                  onClick={(e) => handleNavScroll(e, 'about')}
                   className="footer-link"
                 >
                   About
@@ -55,7 +46,6 @@ export const Footer: React.FC = () => {
               <li>
                 <a
                   href="#experience"
-                  onClick={(e) => handleNavScroll(e, 'experience')}
                   className="footer-link"
                 >
                   Experience
@@ -64,7 +54,6 @@ export const Footer: React.FC = () => {
               <li>
                 <a
                   href="#projects"
-                  onClick={(e) => handleNavScroll(e, 'projects')}
                   className="footer-link"
                 >
                   Projects
@@ -73,7 +62,6 @@ export const Footer: React.FC = () => {
               <li>
                 <a
                   href="#research"
-                  onClick={(e) => handleNavScroll(e, 'research')}
                   className="footer-link"
                 >
                   Research
@@ -82,7 +70,6 @@ export const Footer: React.FC = () => {
               <li>
                 <a
                   href="#skills"
-                  onClick={(e) => handleNavScroll(e, 'skills')}
                   className="footer-link"
                 >
                   Skills
@@ -91,7 +78,6 @@ export const Footer: React.FC = () => {
               <li>
                 <a
                   href="#contact"
-                  onClick={(e) => handleNavScroll(e, 'contact')}
                   className="footer-link"
                 >
                   Contact

@@ -1,3 +1,4 @@
+import { RevealHeading } from '../Common/RevealHeading';
 import React, { useState } from 'react';
 import { PROJECTS_DATA } from '../../config/projectsData';
 import { ProjectFilters } from './ProjectFilters';
@@ -20,14 +21,9 @@ export const Projects: React.FC = () => {
       <div className="projects-container">
         {/* Section Header */}
         <div className="projects-section-header">
-          <div className="section-badge">
-            <FolderGit2 size={13} className="text-accent" />
-            <span>Featured Projects</span>
-          </div>
-
-          <h2 className="section-main-title">
+          <RevealHeading className="section-main-title">
             Software Development <span className="text-accent">&amp;</span> Applied Cryptography
-          </h2>
+          </RevealHeading>
         </div>
 
         {/* Engineering Systems Overview Bar */}

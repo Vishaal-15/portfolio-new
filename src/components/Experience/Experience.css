@@ -57,7 +57,7 @@
 }
 
 .experience-terminal-window:hover {
-  border-color: rgba(25, 196, 200, 0.3);
+  border-color: rgba(var(--accent-rgb), 0.3);
 }
 
 .experience-terminal-header {
@@ -115,15 +115,15 @@
   font-weight: 600;
   letter-spacing: 0.05em;
   padding: 2px 6px;
-  background: rgba(25, 196, 200, 0.08);
-  border: 1px solid rgba(25, 196, 200, 0.25);
+  background: rgba(var(--accent-rgb), 0.08);
+  border: 1px solid rgba(var(--accent-rgb), 0.25);
   border-radius: var(--radius-xs);
   color: var(--accent-primary);
   transition: all var(--transition-fast);
 }
 
 .terminal-copy-btn:hover {
-  background: rgba(25, 196, 200, 0.18);
+  background: rgba(var(--accent-rgb), 0.18);
   border-color: var(--accent-primary);
 }
 
@@ -202,15 +202,15 @@
 }
 
 .filter-toggle-btn:hover {
-  border-color: rgba(25, 196, 200, 0.3);
+  border-color: rgba(var(--accent-rgb), 0.3);
   color: var(--text-primary);
 }
 
 .filter-toggle-btn.filter-active {
-  background: rgba(25, 196, 200, 0.12);
+  background: rgba(var(--accent-rgb), 0.12);
   border-color: var(--accent-primary);
   color: var(--accent-primary);
-  box-shadow: 0 0 10px rgba(25, 196, 200, 0.15);
+  box-shadow: 0 0 10px rgba(var(--accent-rgb), 0.15);
 }
 
 /* --------------------------------------------------------------------------
@@ -273,7 +273,7 @@
   top: 26px;
   bottom: -4px;
   width: 2px;
-  background: linear-gradient(180deg, var(--accent-border) 0%, rgba(25, 196, 200, 0.08) 100%);
+  background: linear-gradient(180deg, var(--accent-border) 0%, rgba(var(--accent-rgb), 0.08) 100%);
   z-index: 1;
 }
 
@@ -292,12 +292,12 @@
 }
 
 .timeline-node-button:hover {
-  background: rgba(25, 196, 200, 0.05);
+  background: rgba(var(--accent-rgb), 0.05);
 }
 
 .timeline-node-button.node-selected {
-  background: rgba(25, 196, 200, 0.08);
-  border: 1px solid rgba(25, 196, 200, 0.2);
+  background: rgba(var(--accent-rgb), 0.08);
+  border: 1px solid rgba(var(--accent-rgb), 0.2);
 }
 
 .timeline-dot-wrapper {
@@ -349,7 +349,7 @@
   font-weight: 700;
   color: var(--accent-primary);
   padding: 1px 4px;
-  background: rgba(25, 196, 200, 0.1);
+  background: rgba(var(--accent-rgb), 0.1);
   border-radius: var(--radius-xs);
 }
 
@@ -408,19 +408,19 @@
 }
 
 .experience-card-container:hover {
-  border-color: rgba(25, 196, 200, 0.3);
+  border-color: rgba(var(--accent-rgb), 0.3);
 }
 
 /* Primary Card Prominence (VIT-AP) */
 .card-primary {
-  border: 1px solid rgba(25, 196, 200, 0.35);
+  border: 1px solid rgba(var(--accent-rgb), 0.35);
   background: var(--bg-panel);
-  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.7), 0 0 25px rgba(25, 196, 200, 0.08);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.7), 0 0 25px rgba(var(--accent-rgb), 0.08);
 }
 
 .card-primary:hover {
-  border-color: rgba(25, 196, 200, 0.55);
-  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.75), 0 0 35px rgba(25, 196, 200, 0.14);
+  border-color: rgba(var(--accent-rgb), 0.55);
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.75), 0 0 35px rgba(var(--accent-rgb), 0.14);
 }
 
 /* --------------------------------------------------------------------------
@@ -447,8 +447,8 @@
   align-items: baseline;
   gap: 0.15rem;
   padding: 0.3rem 0.6rem;
-  background: rgba(25, 196, 200, 0.08);
-  border: 1px solid rgba(25, 196, 200, 0.25);
+  background: rgba(var(--accent-rgb), 0.08);
+  border: 1px solid rgba(var(--accent-rgb), 0.25);
   border-radius: var(--radius-xs);
   flex-shrink: 0;
 }
@@ -498,8 +498,8 @@
 }
 
 .status-current {
-  background: rgba(25, 196, 200, 0.12);
-  border: 1px solid rgba(25, 196, 200, 0.35);
+  background: rgba(var(--accent-rgb), 0.12);
+  border: 1px solid rgba(var(--accent-rgb), 0.35);
   color: var(--accent-primary);
 }
 
@@ -536,8 +536,8 @@
    Recruiter Summary Banner
    -------------------------------------------------------------------------- */
 .recruiter-summary-banner {
-  background: rgba(25, 196, 200, 0.04);
-  border: 1px solid rgba(25, 196, 200, 0.22);
+  background: rgba(var(--accent-rgb), 0.04);
+  border: 1px solid rgba(var(--accent-rgb), 0.22);
   border-left: 3px solid var(--accent-primary);
   border-radius: var(--radius-xs);
   padding: 0.85rem 1.1rem;
@@ -590,7 +590,7 @@
    -------------------------------------------------------------------------- */
 .card-body-content {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
   gap: 1.5rem;
 }
 
@@ -682,8 +682,8 @@
 }
 
 .tech-pill:hover {
-  border-color: rgba(25, 196, 200, 0.35);
-  background: rgba(25, 196, 200, 0.06);
+  border-color: rgba(var(--accent-rgb), 0.35);
+  background: rgba(var(--accent-rgb), 0.06);
   color: var(--accent-primary);
 }
 
@@ -733,7 +733,7 @@
   line-height: 1;
   color: #ffffff;
   letter-spacing: -0.02em;
-  text-shadow: 0 0 16px rgba(25, 196, 200, 0.25);
+  text-shadow: 0 0 16px rgba(var(--accent-rgb), 0.25);
 }
 
 .metric-large .metric-number {
@@ -806,8 +806,8 @@
   font-weight: 700;
   color: var(--accent-primary);
   padding: 2px 6px;
-  background: rgba(25, 196, 200, 0.08);
-  border: 1px solid rgba(25, 196, 200, 0.2);
+  background: rgba(var(--accent-rgb), 0.08);
+  border: 1px solid rgba(var(--accent-rgb), 0.2);
   border-radius: var(--radius-xs);
 }
 
@@ -1036,8 +1036,8 @@
 /* Info Callout Box */
 .arch-info-callout,
 .net-info-callout {
-  background: rgba(25, 196, 200, 0.06);
-  border: 1px solid rgba(25, 196, 200, 0.3);
+  background: rgba(var(--accent-rgb), 0.06);
+  border: 1px solid rgba(var(--accent-rgb), 0.3);
   border-radius: var(--radius-xs);
   padding: 0.65rem 0.85rem;
   display: flex;
@@ -1172,7 +1172,7 @@
 }
 
 .net-node-accent {
-  border-color: rgba(25, 196, 200, 0.25);
+  border-color: rgba(var(--accent-rgb), 0.25);
   background: rgba(10, 18, 25, 0.9);
 }
 
@@ -1217,8 +1217,8 @@
   font-size: 0.6rem;
   font-weight: 700;
   padding: 2px 5px;
-  background: rgba(25, 196, 200, 0.1);
-  border: 1px solid rgba(25, 196, 200, 0.3);
+  background: rgba(var(--accent-rgb), 0.1);
+  border: 1px solid rgba(var(--accent-rgb), 0.3);
   border-radius: var(--radius-xs);
   color: var(--accent-primary);
 }
@@ -1243,8 +1243,8 @@
   font-size: 0.6rem;
   font-weight: 700;
   padding: 2px 7px;
-  background: rgba(25, 196, 200, 0.08);
-  border: 1px solid rgba(25, 196, 200, 0.25);
+  background: rgba(var(--accent-rgb), 0.08);
+  border: 1px solid rgba(var(--accent-rgb), 0.25);
   border-radius: var(--radius-xs);
   color: var(--accent-secondary);
   cursor: pointer;
@@ -1453,7 +1453,8 @@
   }
 
   .experience-metric-panel {
-    min-width: 100%;
+    width: 100%;
+    min-width: 0;
     padding: 0.75rem 0.9rem;
   }
 

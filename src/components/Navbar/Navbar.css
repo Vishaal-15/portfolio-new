@@ -62,7 +62,7 @@
 
 .navbar-brand:hover .brand-name {
   color: #ffffff;
-  text-shadow: 0 0 12px rgba(25, 196, 200, 0.35);
+  text-shadow: 0 0 12px rgba(var(--accent-rgb), 0.35);
 }
 
 /* Desktop Navigation */
@@ -103,7 +103,7 @@
 
 .nav-link.active {
   color: var(--accent-secondary);
-  background-color: rgba(25, 196, 200, 0.09);
+  background-color: rgba(var(--accent-rgb), 0.09);
   font-weight: 600;
 }
 
@@ -144,7 +144,7 @@
 }
 
 .theme-toggle-btn:hover {
-  background: rgba(25, 196, 200, 0.16);
+  background: rgba(var(--accent-rgb), 0.16);
   border-color: var(--accent-primary);
   box-shadow: 0 0 16px var(--accent-glow);
   transform: translateY(-1px) rotate(15deg);
@@ -195,7 +195,7 @@
 .mobile-menu-toggle:focus-visible {
   color: var(--accent-primary);
   border-color: var(--accent-border);
-  background-color: rgba(25, 196, 200, 0.08);
+  background-color: rgba(var(--accent-rgb), 0.08);
 }
 
 /* Mobile Nav Backdrop */
@@ -295,14 +295,14 @@
 
 .mobile-nav-link:hover,
 .mobile-nav-link:active {
-  background: rgba(25, 196, 200, 0.08);
+  background: rgba(var(--accent-rgb), 0.08);
   border-color: var(--accent-border);
   color: var(--accent-primary);
 }
 
 .mobile-nav-link.active {
-  background: rgba(25, 196, 200, 0.12);
-  border-color: rgba(25, 196, 200, 0.4);
+  background: rgba(var(--accent-rgb), 0.12);
+  border-color: rgba(var(--accent-rgb), 0.4);
   color: var(--accent-secondary);
   font-weight: 600;
 }
@@ -333,7 +333,7 @@
 }
 
 .mobile-drawer-theme-btn:hover {
-  background: rgba(25, 196, 200, 0.16);
+  background: rgba(var(--accent-rgb), 0.16);
   border-color: var(--accent-primary);
 }
 
@@ -359,7 +359,7 @@
 }
 
 .mobile-theme-btn:hover {
-  background: rgba(25, 196, 200, 0.18);
+  background: rgba(var(--accent-rgb), 0.18);
   border-color: var(--accent-primary);
   transform: scale(1.04);
 }

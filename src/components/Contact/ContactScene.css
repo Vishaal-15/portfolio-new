@@ -1,0 +1,10 @@
+.contact-scene { height:210svh; position:relative; }
+.contact-stage { height:100svh; position:sticky; top:0; display:grid; place-items:center; overflow:hidden; isolation:isolate; background:#e9e1ef; }
+.contact-light { position:absolute; width:max(80vw,65vh); aspect-ratio:1; border-radius:50%; background:radial-gradient(ellipse,#543668 42%,#6b487d 60%,#9873ac 66%,transparent 73%); filter:blur(14px); z-index:-1; }
+.contact-invitation { text-align:center; padding:0 5vw; }
+.contact-invitation p { max-width:26ch; margin-inline:auto; text-wrap:balance; font:500 clamp(24px,4vw,60px)/1.2 var(--font-sans); letter-spacing:-.055em; color:#201725; }
+.contact-invitation a { display:inline-block; color:#fff8ff; font:italic clamp(44px,8vw,128px)/1.18 Georgia,serif; letter-spacing:-.065em; }
+.contact-invitation a:focus-visible { opacity:1!important;filter:none!important;outline-color:currentColor; }
+@media(prefers-reduced-motion:reduce){.contact-scene,.contact-stage{height:55svh}.contact-stage{position:relative}}
+.contact-night { position:absolute; z-index:-1; inset:-10% -20%; background:linear-gradient(#16101d 65%,#21152cee 84%,transparent); pointer-events:none; }
+

@@ -6,9 +6,9 @@
   position: relative;
   padding: 2.75rem 1.5rem 4rem 1.5rem;
   scroll-margin-top: calc(var(--navbar-height) - 1.5rem);
-  z-index: 10;
-  border-top: 1px solid var(--border-subtle);
-  background: linear-gradient(180deg, rgba(10, 15, 20, 0.4) 0%, rgba(5, 7, 10, 0.9) 100%);
+  z-index: 2;
+  border-top: 1px solid color-mix(in srgb, var(--border-light) 40%, transparent);
+  background: transparent;
 }
 
 .about-crosshairs {
@@ -26,6 +26,8 @@
 }
 
 .about-container {
+  position: relative;
+  z-index: 2;
   max-width: var(--max-width);
   width: 100%;
   margin: 0 auto;
@@ -52,8 +54,8 @@
   color: var(--accent-primary);
   width: fit-content;
   padding: 2px 8px;
-  background: rgba(25, 196, 200, 0.06);
-  border: 1px solid rgba(25, 196, 200, 0.2);
+  background: rgba(var(--accent-rgb), 0.06);
+  border: 1px solid rgba(var(--accent-rgb), 0.2);
   border-radius: var(--radius-xs);
 }
 
@@ -62,7 +64,7 @@
   font-weight: 800;
   line-height: 1.15;
   letter-spacing: -0.02em;
-  color: #ffffff;
+  color: var(--text-primary);
 }
 
 .section-subtext {
@@ -103,7 +105,7 @@
 }
 
 .about-terminal-window:hover {
-  border-color: rgba(25, 196, 200, 0.28);
+  border-color: rgba(var(--accent-rgb), 0.28);
 }
 
 .about-terminal-header {
@@ -167,7 +169,7 @@
   gap: 0.65rem;
   margin: 0.25rem 0 0.25rem 0.2rem;
   padding-left: 0.75rem;
-  border-left: 2px solid rgba(25, 196, 200, 0.28);
+  border-left: 2px solid rgba(var(--accent-rgb), 0.28);
 }
 
 .narrative-paragraph {
@@ -216,7 +218,7 @@
 }
 
 .coursework-item:hover {
-  border-color: rgba(25, 196, 200, 0.25);
+  border-color: rgba(var(--accent-rgb), 0.25);
 }
 
 .coursework-head {
@@ -254,7 +256,7 @@
 }
 
 .capabilities-preview-box:hover {
-  border-color: rgba(25, 196, 200, 0.28);
+  border-color: rgba(var(--accent-rgb), 0.28);
 }
 
 .capabilities-header {
@@ -287,8 +289,8 @@
 }
 
 .capability-card:hover {
-  border-color: rgba(25, 196, 200, 0.35);
-  background-color: rgba(25, 196, 200, 0.05);
+  border-color: rgba(var(--accent-rgb), 0.35);
+  background-color: rgba(var(--accent-rgb), 0.05);
   transform: translateY(-1.5px);
 }
 
@@ -321,7 +323,7 @@
 
 .dossier-card {
   background-color: var(--bg-panel);
-  border: 1px solid rgba(25, 196, 200, 0.2);
+  border: 1px solid rgba(var(--accent-rgb), 0.2);
   border-radius: var(--radius-sm);
   padding: 1rem 1.15rem;
   box-shadow: var(--shadow-panel);
@@ -332,7 +334,7 @@
 }
 
 .dossier-card:hover {
-  border-color: rgba(25, 196, 200, 0.35);
+  border-color: rgba(var(--accent-rgb), 0.35);
 }
 
 .dossier-header {
@@ -358,8 +360,8 @@
   align-items: center;
   gap: 0.35rem;
   padding: 1px 6px;
-  background: rgba(25, 196, 200, 0.08);
-  border: 1px solid rgba(25, 196, 200, 0.25);
+  background: rgba(var(--accent-rgb), 0.08);
+  border: 1px solid rgba(var(--accent-rgb), 0.25);
   border-radius: var(--radius-xs);
   font-size: 0.64rem;
   font-weight: 700;
@@ -378,7 +380,7 @@
 }
 
 .research-field {
-  background: rgba(25, 196, 200, 0.04);
+  background: rgba(var(--accent-rgb), 0.04);
   padding: 0.4rem 0.55rem;
   border-radius: var(--radius-xs);
   border-left: 2px solid var(--accent-primary);
@@ -432,7 +434,7 @@
 }
 
 .attributes-matrix-card:hover {
-  border-color: rgba(25, 196, 200, 0.25);
+  border-color: rgba(var(--accent-rgb), 0.25);
 }
 
 .attributes-header {
@@ -486,7 +488,7 @@
    -------------------------------------------------------------------------- */
 .philosophy-card {
   background-color: var(--bg-panel);
-  border: 1px solid rgba(25, 196, 200, 0.2);
+  border: 1px solid rgba(var(--accent-rgb), 0.2);
   border-radius: var(--radius-sm);
   padding: 1rem 1.15rem;
   box-shadow: var(--shadow-panel);
@@ -497,7 +499,7 @@
 }
 
 .philosophy-card:hover {
-  border-color: rgba(25, 196, 200, 0.35);
+  border-color: rgba(var(--accent-rgb), 0.35);
 }
 
 .philosophy-header {

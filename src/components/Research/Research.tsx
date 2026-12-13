@@ -1,3 +1,4 @@
+import { RevealHeading } from '../Common/RevealHeading';
 import React from 'react';
 import {
   FlaskConical,
@@ -18,13 +19,9 @@ export const Research: React.FC = () => {
       <div className="research-container">
         {/* Section Header */}
         <div className="research-header">
-          <div className="section-badge">
-            <FlaskConical size={13} className="text-accent" />
-            <span>Research &amp; Publications</span>
-          </div>
-          <h2 className="research-section-title">
+          <RevealHeading className="research-section-title">
             Research <span className="text-accent">&amp;</span> Publications
-          </h2>
+          </RevealHeading>
           <div className="research-divider" aria-hidden="true" />
           <p className="research-lead-text font-sans">
 

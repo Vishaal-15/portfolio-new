@@ -50,7 +50,7 @@
 
 .skills-matrix-card {
   background-color: var(--bg-panel, #080c14);
-  border: 1px solid rgba(25, 196, 200, 0.18);
+  border: 1px solid rgba(var(--accent-rgb), 0.18);
   border-radius: var(--radius-sm, 8px);
   padding: 1.65rem 1.5rem;
   display: flex;
@@ -64,8 +64,8 @@
 
 .skills-matrix-card:hover {
   transform: translateY(-4px);
-  border-color: rgba(25, 196, 200, 0.5);
-  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.65), 0 0 20px rgba(25, 196, 200, 0.15);
+  border-color: rgba(var(--accent-rgb), 0.5);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.65), 0 0 20px rgba(var(--accent-rgb), 0.15);
 }
 
 .matrix-card-header {
@@ -73,7 +73,7 @@
   align-items: center;
   gap: 0.85rem;
   padding-bottom: 0.85rem;
-  border-bottom: 1px solid rgba(25, 196, 200, 0.12);
+  border-bottom: 1px solid rgba(var(--accent-rgb), 0.12);
 }
 
 .matrix-icon-wrapper {

@@ -174,7 +174,7 @@
 .footer-top-btn:hover {
   border-color: var(--accent-border);
   color: var(--text-primary);
-  background: rgba(25, 196, 200, 0.05);
+  background: rgba(var(--accent-rgb), 0.05);
 }
 
 .footer-top-btn:hover .top-arrow-icon {

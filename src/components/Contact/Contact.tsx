@@ -1,3 +1,4 @@
+import { RevealHeading } from '../Common/RevealHeading';
 import React from 'react';
 import { PORTFOLIO_DATA } from '../../config/portfolioData';
 import { Mail, Linkedin, Github, ArrowUpRight } from 'lucide-react';
@@ -11,14 +12,9 @@ export const Contact: React.FC = () => {
       <div className="contact-container">
         {/* Section Header */}
         <div className="contact-header">
-          <div className="section-badge">
-            <Mail size={13} className="text-accent" />
-            <span>Get in Touch</span>
-          </div>
-
-          <h2 className="contact-title">
+          <RevealHeading className="contact-title">
             Let&apos;s Connect
-          </h2>
+          </RevealHeading>
 
           <p className="contact-description font-sans">
             Whether you have a question, a project proposal, or just want to discuss the latest in cybersecurity and ethical hacking, my inbox is open. I&apos;ll get back to you as soon as possible.
@@ -43,22 +39,8 @@ export const Contact: React.FC = () => {
 
         {/* Direct Channels Cards Grid */}
         <div className="contact-links-grid" role="region" aria-label="Direct Communication Channels">
-          {/* EMAIL Channel */}
+          {/* LinkedIn Channel */}
           <div className="contact-card">
-            <span className="contact-card-label">Email</span>
-            <a
-              href={`mailto:${contact.email}`}
-              className="contact-card-link"
-              aria-label={`Send email to ${contact.email}`}
-            >
-              <Mail size={16} className="contact-card-icon text-accent" />
-              <span className="contact-card-value">{contact.email}</span>
-            </a>
-          </div>
-
-          {/* LINKEDIN Channel */}
-          <div className="contact-card">
-            <span className="contact-card-label">LinkedIn</span>
             <a
               href={contact.linkedin}
               target="_blank"
@@ -66,15 +48,14 @@ export const Contact: React.FC = () => {
               className="contact-card-link"
               aria-label="LinkedIn profile (opens in a new tab)"
             >
-              <Linkedin size={16} className="contact-card-icon text-accent" />
-              <span className="contact-card-value">linkedin.com/in/vishaal-ak</span>
+              <Linkedin size={17} className="contact-card-icon text-accent" />
+              <span className="contact-card-value">LinkedIn</span>
               <ArrowUpRight size={14} className="contact-card-external" />
             </a>
           </div>
 
-          {/* GITHUB Channel */}
+          {/* GitHub Channel */}
           <div className="contact-card">
-            <span className="contact-card-label">GitHub</span>
             <a
               href={contact.github}
               target="_blank"
@@ -82,8 +63,8 @@ export const Contact: React.FC = () => {
               className="contact-card-link"
               aria-label="GitHub profile (opens in a new tab)"
             >
-              <Github size={16} className="contact-card-icon text-accent" />
-              <span className="contact-card-value">github.com/Vishaal-15</span>
+              <Github size={17} className="contact-card-icon text-accent" />
+              <span className="contact-card-value">GitHub</span>
               <ArrowUpRight size={14} className="contact-card-external" />
             </a>
           </div>

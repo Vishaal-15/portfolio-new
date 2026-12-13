@@ -1,3 +1,4 @@
+import { RevealHeading } from '../Common/RevealHeading';
 import React from 'react';
 import { Shield, Lock, Cpu, Code2, Server, Cloud } from 'lucide-react';
 import './Skills.css';
@@ -90,14 +91,9 @@ export const Skills: React.FC = () => {
       <div className="skills-container">
         {/* Section Header */}
         <div className="skills-section-header">
-          <div className="section-badge">
-            <Cpu size={13} className="text-accent" />
-            <span>Skills &amp; Expertise</span>
-          </div>
-
-          <h2 className="section-main-title">
+          <RevealHeading className="section-main-title">
             Technical Competencies <span className="text-accent">&amp;</span> Toolchain
-          </h2>
+          </RevealHeading>
         </div>
 
         {/* 6-Card Clean Grid */}

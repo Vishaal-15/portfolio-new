@@ -1,25 +1,32 @@
+import { RevealHeading } from '../Common/RevealHeading';
 import React from 'react';
+import { motion, useReducedMotion, useSpring, useTransform, type MotionValue } from 'motion/react';
 import { ProfileTerminal } from './ProfileTerminal';
 import { CapabilityPreview } from './CapabilityPreview';
 import { ProfileMetadata } from './ProfileMetadata';
 import { PhilosophyCard } from './PhilosophyCard';
-import { ShieldCheck } from 'lucide-react';
 import './About.css';
 
-export const About: React.FC = () => {
+interface AboutProps {
+  sectionRef: React.RefObject<HTMLElement>;
+  entryProgress: MotionValue<number>;
+}
+
+export function About({ sectionRef, entryProgress }: AboutProps) {
+  const reduced = useReducedMotion();
+  // Arrive smoothly right as the Astra starburst clears across the viewport, with zero staggered delay.
+  const smoothEntry = useSpring(entryProgress, { stiffness: 110, damping: 22, mass: 0.5 });
+  const opacity = useTransform(smoothEntry, [0.16, 0.42], [0, 1]);
+  const y = useTransform(smoothEntry, [0.16, 0.42], [22, 0]);
+
   return (
-    <section id="about" className="about-section" aria-label="About Vishaal A K">
-      <div className="about-container">
+    <section ref={sectionRef} id="about" className="about-section" aria-label="About Vishaal A K">
+      <motion.div className="about-container" style={reduced ? undefined : { opacity, y }}>
         {/* Section Header */}
         <div className="about-section-header">
-          <div className="section-badge">
-            <ShieldCheck size={13} className="text-accent" />
-            <span>About &amp; Foundations</span>
-          </div>
-
-          <h2 className="section-main-title">
+          <RevealHeading className="section-main-title">
             Academic Foundations <span className="text-accent">&amp;</span> Lab Research
-          </h2>
+          </RevealHeading>
 
           <div className="section-subtext">
             <span></span>
@@ -40,7 +47,7 @@ export const About: React.FC = () => {
             <PhilosophyCard />
           </div>
         </div>
-      </div>
+      </motion.div>
     </section>
   );
-};
+}

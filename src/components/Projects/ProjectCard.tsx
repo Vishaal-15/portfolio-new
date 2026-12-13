@@ -1,12 +1,13 @@
 import React from 'react';
 import { ProjectItem } from '../../config/projectsData';
-import { FolderGit2, ExternalLink } from 'lucide-react';
+import { ExternalLink } from 'lucide-react';
 
 interface ProjectCardProps {
   project: ProjectItem;
 }
 
 export const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
+  const result = project.metrics[0];
   return (
     <article
       id={`project-${project.id}`}
@@ -15,9 +16,7 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
     >
       {/* Top Bar: Folder Icon on left, GitHub Link on right */}
       <div className="project-card-top">
-        <div className="project-folder-icon" aria-hidden="true">
-          <FolderGit2 size={32} className="text-accent" />
-        </div>
+        {result && <div className="project-result"><strong>{result.value}</strong><small>{result.label}</small></div>}
         <div className="project-actions">
           <a
             href={project.githubUrl}
@@ -60,3 +59,4 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
     </article>
   );
 };
+
