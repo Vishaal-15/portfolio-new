@@ -141,7 +141,7 @@ export const PORTFOLIO_DATA: PortfolioConfig = {
   currentYear: "Fourth-Year Undergraduate (2021 — 2025)",
   location: "Coimbatore, India",
   researchLab: "Centre of Excellence in Cyber Security, VIT-AP University",
-  resumePath: "/resume.pdf",
+  resumePath: "/resume.pdf?v=2",
   systemHost: "research-workstation",
   terminalUser: "vishaal",
   workingDirectory: "/academic/research/systems",
@@ -171,7 +171,7 @@ export const PORTFOLIO_DATA: PortfolioConfig = {
     targetDegree: "Master of Science (M.S.) in Computer Science / Cybersecurity",
     statementHeadline: "Engineering Defensible, Secure Systems & Intelligent Anomaly Detection",
     researchFocusSummary: "Bridging rigorous academic research with robust software engineering—investigating high-throughput security event pipelines, first-principles cryptography, and adversarial robustness in generative models.",
-    cvUrl: "/resume.pdf",
+    cvUrl: "/resume.pdf?v=2",
     cvLabel: "Download Academic CV (PDF)",
     coursework: [
       {
